@@ -1,1 +1,1 @@
-print("mys")
+print("mysore")
